@@ -3,7 +3,7 @@ import Image from 'next/image'
 import { ChevronDown,Search } from 'lucide-react'
 export default function Header() {
 	return (
-		<div id="header" className="bg-black h-11.5 flex justify-between items-center">
+		<div id="header" className="bg-black h-11.5 flex justify-between items-center sticky top-0 z-50">
 			<ul id="nav" className="text-white flex h-11.5 uppercase items-center text-[16px] stroke-[2.5]">
 				<li>
 					<a href="#" className="px-6  leading-11.5 hover:text-black hover:bg-[#ccc] inline-block">
